@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Personal Homepage</title>
+        <link rel="stylesheet" href="CSS/styles.css">
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+    <body>
+        <header class ="font-serif">
+            <nav class="navigation-bar">
+                <div class="first-name">Oscar</div>
+              <ul>
+                <li><a href ="#about">About</a></li>
+                <li><a href="#links">Links</a></li>
+              </ul>
+            </nav>
+        </header>
+        <main>
+            <section id ="about" class = "flex h-screen items-center p-[0_10%] font-serif">
+              <div class = "about-content">
+                <h1>Hi, I'm Oscar Castro</h1>
+                <h2>Information Technology Specialist</h2>
+                <p><mark>Short Bio: </mark> I'm a second-year graduate student in Computer Science at East Carolina University. Alongside my master's degree, 
+                  I'm completing a Software Engineering certificate and working with the university's ITCS department. With that being said, I currently learning
+                  more about web development (front-end and back-end) and I enjoy building applications/pages that are user-friendly and learning new programming languages. 
+                </p>
+             </div>
+             <figure>
+                <img class="profile-picture" src="Images/Personal-Image.jpeg" alt="Profile Picture">
+                <figcaption class = "profile-caption"><mark>Undergraduate graduation</mark></figcaption> 
+              </figure>
+            </section>
+            <section id="links" class ="font-serif font-bold">
+                <h3 class = "text-center text-3xl">Links</h3>
+                <div class = "links-container">
+                  <div class ="link-item left">
+                   <p class = "github-title"><strong>Github</strong></p>
+                    <figure>
+                      <a href="https://github.com/OscarCastro2024">
+                       <img class ="github-logo" src="Images/github-image.png" alt="Github Logo"> 
+                      </a>
+                      <figcaption class = "github-caption"><mark>Click on the image above</mark></figcaption>  
+                    </figure>     
+                  </div>
+                  <div class ="w-[35%] text-right">  
+                     <p class = "text-[24px] font-bold mb-2 mr-[70px]">LinkedIn</p>
+                    <figure >
+                      <a href="https://www.linkedin.com/in/oscar-castro-velazquez-4331832a7/" class = "inline-block">
+                       <img class="w-[250px] h-auto" src="Images/LinkedIn.jpg" alt="LinkedIn Logo">
+                      </a>
+                     <figcaption class = "linkedin-caption"><mark>Click on the image above</mark></figcaption> 
+                   </figure>
+                  </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div>
+              Author: Oscar Castro</br>
+              &copy; 2026 copyright reserved<br>
+            </div>
+            <div class = "footer-right">
+              <p class = "work-hours">Work Hours: Mon-Fri - <time> 9:00 am</time> to <time>5:00 pm</time></p>
+              <small><a href="mailto:osfercv@outlook.com" class="text-blue-600 underline hover:text-blue-800">osfercv@outlook.com</a></small>
+            </div>
+        </footer>
+    </body>
+</html>
